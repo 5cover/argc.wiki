@@ -2,7 +2,7 @@
 
 This page contains an annotated, valid version of `argc.c`, where each C token is explained line by line.
 
-Use it to understand the anatomy of a command-line utility—or just to enjoy the ridiculousness of it all.
+Use it to understand the anatomy of a command-line utility&mdash;or just to enjoy the ridiculousness of it all.
 
 ## `argc-annoated.c`: argc's source, annotated
 

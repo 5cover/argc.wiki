@@ -9,7 +9,7 @@ it prints the number of arguments passed to it.
 
 That's it.
 
-But—*around* those three lines lives a whole world of learning.
+But&mdash;*around* those three lines lives a whole world of learning.
 
 This wiki isn’t here because `argc` needs documentation.
 It’s here because **you** might want to learn how tiny tools like this one
@@ -20,7 +20,7 @@ fit into the larger tradition of Unix-style software:
 - Why are installation scripts structured the way they are?
 - What does `/usr/local/bin` even mean?
 
-You’ll find answers here—not because `argc` is complex, but because
+You’ll find answers here&mdash;not because `argc` is complex, but because
 its simplicity gives us the perfect excuse to explore how Linux
 software is documented, installed, packaged, and shared.
 

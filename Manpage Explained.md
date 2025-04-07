@@ -8,7 +8,7 @@
   - [❌ DON'T](#-dont)
 - [🔤 A very tiny intro to TROFF](#-a-very-tiny-intro-to-troff)
 - [Section-by-section breakdown of `argc.1`](#section-by-section-breakdown-of-argc1)
-  - [`.TH` — Title Header](#th--title-header)
+  - [`.TH` &mdash; Title Header](#th--title-header)
   - [`.SH NAME`](#sh-name)
   - [`.SH SYNOPSIS`](#sh-synopsis)
   - [`.SH DESCRIPTION`](#sh-description)
