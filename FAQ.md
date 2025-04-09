@@ -1,4 +1,4 @@
-# FAQ (Frequently Asked Question~~s~~)
+# FAQ (Frequently Asked Question)
 
 ## Q1: Why?
 

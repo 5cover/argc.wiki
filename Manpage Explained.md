@@ -6,9 +6,9 @@
 - [How to write a good manpage](#how-to-write-a-good-manpage)
   - [✅ DO](#-do)
   - [❌ DON'T](#-dont)
-- [🔤 A very tiny intro to TROFF](#-a-very-tiny-intro-to-troff)
+- [A very tiny intro to TROFF](#a-very-tiny-intro-to-troff)
 - [Section-by-section breakdown of `argc.1`](#section-by-section-breakdown-of-argc1)
-  - [`.TH` &mdash; Title Header](#th--title-header)
+  - [`.TH` — Title Header](#th--title-header)
   - [`.SH NAME`](#sh-name)
   - [`.SH SYNOPSIS`](#sh-synopsis)
   - [`.SH DESCRIPTION`](#sh-description)
@@ -95,7 +95,7 @@ You don't need a troff degree to write a manpage. If you copy-paste a template a
 - Assume users know anything
 - Make it funny instead of helpful (unless you’re `argc`, of course)
 
-## 🔤 A very tiny intro to TROFF
+## A very tiny intro to TROFF
 
 Troff macros are line-based and start with a **dot (`.`)**
 
